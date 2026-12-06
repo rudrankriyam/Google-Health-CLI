@@ -1,6 +1,6 @@
 module github.com/rudrankriyam/Google-Health-CLI
 
-go 1.26.5
+go 1.26.11
 
 require golang.org/x/oauth2 v0.38.0
 
